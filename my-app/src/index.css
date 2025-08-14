@@ -1,0 +1,58 @@
+.card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin: 20px;
+  text-align: center;
+  max-width: 250px;
+
+}
+.card:hover {
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card img{
+  width: 200px;
+  height: auto;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.card h2 {
+  font-size: 1.5em;
+  margin: 10px 0;
+}
+.card p {
+  font-size: 1em;
+  color: #555;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.button {
+  background-color: #61dafb;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+}
+.button:hover {
+  background-color: #21a1f1;
+} 
+
+.student {
+  max-width: 400px;
+  font-family:Arial, sans-serif;
+  font-size: 2em;
+  padding: 10px;
+  border: 1px solid #ccc;
+
+
+}
+
+.student p{
+  font-size: 1.2em;
+  color: #333;
+}
