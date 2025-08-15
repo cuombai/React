@@ -5,13 +5,15 @@ import './App.css'
 // import Header from './Header.jsx'
 // import Footer from './Footer.jsx'
 // import Food from './Food.jsx'
-import Card from "./Card.jsx"
+import Navbar from './Navbar.jsx'
 // import Button from "./Button
 // import Student from './Student.jsx'
 function App() {
   // const [count, setCount] = u/seState(0)
     return(
- 
+      <>
+      <Navbar/>
+      </>
     )
 
 }

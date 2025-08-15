@@ -1,0 +1,76 @@
+.image-slider {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  height: 500px;
+  margin: 2rem auto;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Image container stays centered */
+.image-container {
+  position: relative;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  will-change: opacity, transform;
+  transform: scale(calc(1 - (var(--offset) * 0.1))) translateX(calc(var(--offset) * -100%));
+  z-index: calc(10 - abs(var(--offset)));
+}
+
+/* Image size constraints */
+.slide-image {
+  width: 80px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Navigation buttons */
+.nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.4);
+  border: none;
+  font-size: 2rem;
+  color: #fff;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: background 0.3s ease;
+  z-index: 20;
+}
+
+.nav:hover {
+  background: rgba(0,0,0,0.6);
+}
+
+.nav.left {
+  left: 10px;
+  top: 40%;
+}
+
+.nav.right {
+  right: 10px;
+  top: 40%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .image-slider {
+    height: 300px;
+  }
+
+  .slide-image {
+    max-width: 60px;
+    max-height: 100px;
+  }
+
+  .nav {
+    font-size: 1.5rem;
+  }
+}

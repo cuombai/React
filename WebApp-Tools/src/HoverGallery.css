@@ -1,0 +1,121 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  width: 100%;
+  gap: 16px;
+  padding: 0 2rem; /* optional horizontal padding */
+  transition: 0.3s;
+  overflow-x: auto; /* allows horizontal scroll if needed */
+}
+
+.container li {
+  position: relative;
+  overflow: hidden;
+  flex: 0 0 180px; /* increased base width */
+  height: 100%;
+  border-radius: 5px;
+  border: 1.2px solid whitesmoke;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1), inset 0 0 5px rgba(0, 0, 0, 0.1);
+  transition: flex 0.3s ease, transform 0.3s ease;
+}
+
+.container li:hover {
+  flex: 0 1 320px; /* expanded width on hover */
+  transform: scale(1.05);
+  z-index: 10;
+  opacity: 1;
+}
+
+.container li img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.container li .content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  color: #fff;
+  padding: 15px;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.3));
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+}
+
+.container li:hover .content {
+  opacity: 1;
+  visibility: visible;
+}
+
+.container span {
+  text-align: center;
+  width: 100%;
+}
+
+.container h2 {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 4px;
+  margin-bottom: 3px;
+  white-space: nowrap;
+  color: #f39c12;
+}
+
+.container p {
+  font-weight: 300;
+  font-size: 14px;
+  color: #ffffff;
+}
+@media (max-width: 768px) {
+  .container {
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12px;
+    padding: 1rem;
+    height: auto;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+
+  .container li {
+    flex: 0 0 90px; /* smaller base width */
+    height: 200px;
+    scroll-snap-align: start;
+    border-radius: 6px;
+  }
+
+  .container li:hover {
+    flex: 0 0 110px; /* reduced hover expansion */
+    transform: scale(1.03);
+  }
+
+  .container h2 {
+    font-size: 16px;
+    line-height: 1.2;
+    margin-bottom: 4px;
+  }
+
+  .container p {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .container li .content {
+    padding: 10px;
+  }
+
+}
+
